@@ -140,7 +140,8 @@ add_to_apps_screen = [
 
 # include js, css files in header of desk.html
 # app_include_css = "/assets/livestock_management/css/livestock_management.css"
-# app_include_js = "/assets/livestock_management/js/livestock_management.js"
+app_include_js = ["/assets/livestock_management/js/branding_fallback.js"]
+boot_session = "livestock_management.branding.apply_branding_to_boot"
 
 # include js, css files in header of web template
 # web_include_css = "/assets/livestock_management/css/livestock_management.css"
